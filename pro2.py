@@ -91,7 +91,7 @@ st.set_page_config(
 # --- Header ---
 st.markdown(
     """
-<center><div class="head" style="color:orange;"border="2 solid red" > <h1> INTERN RETENTION PREDICTOR 👨‍🔬</h1></div></center>
+<center><div class="head" style="color:orange;"border="2 solid red" > <h1> INTERN RETENTION PREDICTOR 👨‍🔬 (IRP)</h1></div></center>
 
 <center><p style=" color:white;"> <b>Using ML to stabilize North West talent pipelines<br></b>
 Our solutions provide HR teams with actionable insights to optimize
