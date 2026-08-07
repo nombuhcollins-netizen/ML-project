@@ -120,7 +120,7 @@ def user_input_features():
 input_df = user_input_features()
 numeric_cols = input_df.select_dtypes(include=['float64', 'int64']).columns
 input_df[numeric_cols] = input_df[numeric_cols].round(2)
-st.write(input_df.dtypes)
+#st.write(input_df.dtypes)
 
 # --- Main panel ---
 st.header("Your Input")
