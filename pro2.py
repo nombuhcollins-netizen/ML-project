@@ -118,6 +118,7 @@ def user_input_features():
     return pd.DataFrame(data, index=[0])
 
 input_df = user_input_features()
+input_df= input_df.round(2)
 st.write(input_df.dtypes)
 
 # --- Main panel ---
