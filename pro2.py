@@ -105,7 +105,7 @@ st.sidebar.header("Selection Features")
 
 def user_input_features():
     Department = st.sidebar.selectbox("Department", set(dept_map.keys()))
-    Internship_Duration_Weeks = st.sidebar.number_input('Internship_Duration_Weeks', max_value=21, min_value=0)
+    Internship_Duration_Weeks = st.sidebar.number_input('Internship_Duration_Weeks', max_value=21, min_value=0, step=1, format="%d")
     Feedback_Score = st.sidebar.number_input('Feedback_Score',max_value=10.0 , min_value=0.0, step=0.01, format="%.2f")
     Commute_Distance_km = st.sidebar.number_input('Commute_Distance_km', max_value=20.0, min_value=0.0, format="%.2f")
 
@@ -115,11 +115,11 @@ def user_input_features():
         'Feedback_Score': Feedback_Score,
         'Commute_Distance_km': Commute_Distance_km
     }
-    return pd.DataFrame(data, index=[0])
+    return data
 
 input_df = user_input_features()
 input_df= input_df.round(2)
-st.write(input_df.dtypes)
+#st.write(input_df.dtypes)
 
 # --- Main panel ---
 st.header("Your Input")
