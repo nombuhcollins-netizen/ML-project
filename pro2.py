@@ -118,6 +118,7 @@ def user_input_features():
     return pd.DataFrame(data, index=[0])
 
 input_df = user_input_features()
+st.write(input_df.dtypes)
 
 # --- Main panel ---
 st.header("Your Input")
