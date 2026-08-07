@@ -115,11 +115,12 @@ def user_input_features():
         'Feedback_Score': Feedback_Score,
         'Commute_Distance_km': Commute_Distance_km
     }
-    return data
+    return pd.DataFrame(data, index=[0])
 
 input_df = user_input_features()
-input_df= input_df.round(2)
-#st.write(input_df.dtypes)
+numeric_cols = input_df.select_dtypes(include=['float64', 'int64']).columns
+input_df[numeric_cols] = input_df[numeric_cols].round(2)
+st.write(input_df.dtypes)
 
 # --- Main panel ---
 st.header("Your Input")
